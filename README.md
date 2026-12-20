@@ -1,4 +1,4 @@
-# Parsona — Socail Automation Platform
+# Parsona — Social Automation Platform
 
 > A modern, self-hostable CRM and automation platform for WhatsApp® built with **Next.js 16** and **Supabase**. Manage a shared team inbox, visual sales pipelines, contact lists, broadcasts, and no-code automations—with complete ownership of your data.
 
